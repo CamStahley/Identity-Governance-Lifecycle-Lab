@@ -79,7 +79,7 @@ The lab simulates an enterprise IT environment where an IAM administrator manage
 | Transfer Approval | ![Transfer Approval](Screenshots/03-Robert-Transfer-Approval.png) |
 | Updated Employee Profile | ![Updated Profile](Screenshots/04-Robert-Updated-Profile.png) |
 | Finance Access Removed | ![Finance Removed](Screenshots/05-Robert-Finance-Access-Removed.png) |
-| HR Access Assigned | ![HR Assigned](Screenshots/06-Robert-HR-Access-Assigned.png) |
+| HR Access Assigned | ![HR Assigned](Screenshots/06-Robert-HR-Access-Asigned.png) |
 
 ---
 
@@ -126,7 +126,7 @@ Documented employee access changes, simulated authorization records, administrat
 
 ### Audit Report
 
-![Identity Governance Audit](Screenshots/12-CamTech-Identity-Governance-Audit-Report.png)
+![Identity Governance Audit](Screenshots/12-Identity-Governance-Audit-Report.png)
 
 ---
 
